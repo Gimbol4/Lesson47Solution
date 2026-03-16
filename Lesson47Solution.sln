@@ -7,6 +7,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "task01project", "task01proj
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Task02project", "Task02project\Task02project.vcxproj", "{CE27BB20-5F37-4474-8146-00AF08870B90}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "task03project", "task03project\task03project.vcxproj", "{02F559D0-52BF-4268-8CD7-883B1D94EA76}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -31,6 +33,14 @@ Global
 		{CE27BB20-5F37-4474-8146-00AF08870B90}.Release|x64.Build.0 = Release|x64
 		{CE27BB20-5F37-4474-8146-00AF08870B90}.Release|x86.ActiveCfg = Release|Win32
 		{CE27BB20-5F37-4474-8146-00AF08870B90}.Release|x86.Build.0 = Release|Win32
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Debug|x64.ActiveCfg = Debug|x64
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Debug|x64.Build.0 = Debug|x64
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Debug|x86.ActiveCfg = Debug|Win32
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Debug|x86.Build.0 = Debug|Win32
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Release|x64.ActiveCfg = Release|x64
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Release|x64.Build.0 = Release|x64
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Release|x86.ActiveCfg = Release|Win32
+		{02F559D0-52BF-4268-8CD7-883B1D94EA76}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
